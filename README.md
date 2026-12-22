@@ -1,94 +1,64 @@
-<h1 align="center">Hi 👋, I'm Mitul</h1>
-<h3 align="center">I impelment client ideas in software. </h3>
+# Hi, I'm Mitul Nasit 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=MitulNasit&label=Profile%20views&color=0e75b6&style=flat" alt="MitulNasit" /> </p>
+**Java Software Developer | Backend & ERP Systems | Static Analysis & Developer Tooling**
 
-- 🔭 I’m currently studing **Master in Computer Science**
+I build enterprise software with Java, Angular, SQL and REST APIs. Since joining the software industry in 2023, I have progressed from a student developer to a full-time software developer, working on complex business workflows, warehouse systems, reporting and database-backed features.
 
-- 🌱 I’m currently learning **Javascript**
+My Master's thesis explores partial Java compilation for static analysis, combining practical software engineering with research into source-code models, compiler diagnostics and bytecode analysis.
 
+[LinkedIn](https://www.linkedin.com/in/mitul-nasit-3ba2b418b) · [Stack Overflow](https://stackoverflow.com/users/20793923/mitul-nasit) · [GitHub](https://github.com/mknasit) · [Email](mailto:imitulnasit@gmail.com)
 
-- 💬 Ask me about **Python, java, Web Technologis**
+## What I work on
 
-- 📫 How to reach me **imitulnasit@gmail.com**
+- **Backend engineering:** Java business logic, REST APIs, transactional workflows and service integration.
+- **Enterprise applications:** Angular interfaces, SQL, database migrations, sales, production and warehouse processes.
+- **Reporting:** JasperReports, iText, PDF generation, dynamic aggregation and precision-sensitive calculations.
+- **Engineering practices:** production debugging, refactoring, build troubleshooting, technical reviews and colleague support.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/mitul-nasit-3ba2b418b" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="arvind-s-87251b208" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/20793923/mitul-nasit" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="arvind-singh" height="30" width="40" /></a>
-<a href="https://www.instagram.com/mitul.nasit" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="_python.py_" height="30" width="40" /></a>
-</p>
-<h3 align="left">Languages</h3>
+## Master's thesis
 
-<p dir="auto">
-    <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
-    <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" />
-    <img src="https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL" />
-    <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-    <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-    <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-</p>
+### Enhancing and Evaluating Partial Java Compilation for Static Analysis
 
-<h3 align="left">Frameworks</h3>
-<p dir="auto">
-    <img src="https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-    <img src="https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray" alt="DjangoREST" />
-    <img src="https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-    <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React" />
-    <img src="https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D" alt="Vue" />
-    <img src="https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
-    <img src="https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-</p>
+I developed and evaluated **JESSpro**, an extension of the existing JESS partial-compilation pipeline. JESSpro retains JavaParser-based slicing and introduces Spoon-informed stub synthesis to produce analyzable bytecode from incomplete Java source contexts.
 
-<h3 align="left">Databases</h3>
-<p dir="auto">
-    <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-    <img src="https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-    <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" alt="Postgres" />
-    <img src="https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-    <img src="https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white" alt="Firebase" />
-    <img src="https://img.shields.io/badge/cassandra-%231287B1.svg?style=for-the-badge&logo=apache-cassandra&logoColor=white" alt="ApacheCassandra" />
-</p>
+```text
+Java source → Method-level slice → Spoon-based stub synthesis
+            → Java compiler → Partial bytecode → SootUp / Jimple
+```
 
-<h3 align="left">Hosting</h3>
-<p dir="auto">
-    <img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
-    <img src="https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white" alt="Google" />
-    <img src="https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white" alt="Heroku" />
-    <img src="https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white" alt="DigitalOcean" />
-</p>
+| Research area | Evaluation and findings |
+| --- | --- |
+| Source-level resolution | 917,584 occurrences; Spoon resolved 94.0% versus 61.4% for JavaParser under the evaluated incomplete-classpath configuration. |
+| Partial compilation | 26,775 target methods from 283 repositories; baseline JESS and JESSpro achieved comparable global compilation success (60.31% and 60.35%). |
+| Downstream analysis | 17,625 Jimple-comparable method pairs; 74.40% were identical at the evaluated Jimple level. Constant propagation revealed differences among comparable non-identical cases. |
 
-<h3 align="left">Tools</h3>
-<p dir="auto">
-    <img src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="Visual" />
-    <img src="https://img.shields.io/badge/pycharm-143?style=for-the-badge&logo=pycharm&logoColor=black&color=black&labelColor=green" alt="PyCharm" />
-    <img src="https://img.shields.io/badge/sublime_text-%23575757.svg?style=for-the-badge&logo=sublime-text&logoColor=important" alt="Sublime" />
-    <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-    <img src="https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white" alt="Adobe" />
-    <img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-    <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
+### Selected research repositories
 
+| Repository | Focus |
+| --- | --- |
+| [jess](https://github.com/mknasit/jess/tree/spoon-minimal-stubber) | JESSpro implementation: Spoon-informed stub synthesis extending the existing JESS pipeline. |
+| [jess-testing](https://github.com/mknasit/jess-testing) | Experimental harness comparing Spoon and JavaParser under incomplete dependency context. |
+| [SootUp integration](https://github.com/mknasit/SootUp/tree/develop/sootup.jess.integration) | Research-specific integration in the SootUp codebase for comparing partial and reference bytecode. |
+| [jesspro-artifacts](https://github.com/mknasit/jesspro-artifacts) | Reproducibility material, experimental configurations, logs and evaluation results. |
 
+## Selected professional experience
 
-<h3 align="left">Operating System</h3>
-<p dir="auto">
-    <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-    <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
-</p>
+- Designed and implemented priority-based warehouse stock-allocation logic, including stateful consumption and BigDecimal-based precision improvements.
+- Implemented a transactional mobile stock-loading workflow with REST integration and lifecycle validation.
+- Developed configurable sales-statistics reports, production-order workflows and cost-center business processes.
+- Contributed to database migrations, integration improvements, release-candidate merges and production troubleshooting.
 
+## Technical stack
 
+| Area | Technologies and concepts |
+| --- | --- |
+| Languages | Java, SQL, TypeScript, JavaScript, Python |
+| Application development | Angular, REST APIs, ERP workflows, relational databases, Flyway |
+| Reporting | JasperReports, iText |
+| Program analysis | Spoon, JavaParser, JavaSymbolSolver, SootUp, Jimple, ASM |
+| Build and quality | Maven, Jenkins, Git, JUnit, Java compiler API, Tomcat |
 
+## Current interests
 
+Java backend engineering · Developer tooling · AI-assisted software engineering · Static analysis · Program analysis · Research engineering
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" alt="angularjs" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://cassandra.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_cassandra/apache_cassandra-icon.svg" alt="cassandra" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=MitulNasit&show_icons=true&locale=en&layout=compact" alt="MitulNasit" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=MitulNasit&show_icons=true&locale=en" alt="MitulNasit" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user="MitulNasit&" alt="MitulNasit" /></p>
-
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=MitulNasit" alt="MitulNasit" /></a> </p>
