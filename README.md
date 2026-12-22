@@ -38,15 +38,6 @@ The research focused on three areas:
 - Evaluating Spoon-informed stub synthesis against baseline JESS.
 - Studying how partial compilation affects bytecode-level analysis using SootUp, Jimple and constant propagation.
 
-### Selected research repositories
-
-| Repository | Focus |
-| --- | --- |
-| [jess](https://github.com/mknasit/jess/tree/spoon-minimal-stubber) | JESSpro implementation: Spoon-informed stub synthesis extending the existing JESS pipeline. |
-| [jess-testing](https://github.com/mknasit/jess-testing) | Experimental harness comparing Spoon and JavaParser under incomplete dependency context. |
-| [SootUp integration](https://github.com/mknasit/SootUp/tree/develop/sootup.jess.integration) | Research-specific integration in the SootUp codebase for comparing partial and reference bytecode. |
-| [jesspro-artifacts](https://github.com/mknasit/jesspro-artifacts) | Reproducibility material, experimental configurations, logs and evaluation results. |
-
 ## 🚀 Selected professional experience
 
 - Designed and implemented priority-based warehouse stock-allocation logic, including stateful consumption and BigDecimal-based precision improvements.
