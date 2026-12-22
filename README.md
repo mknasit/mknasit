@@ -32,11 +32,11 @@ Java source → Method-level slice → Spoon-based stub synthesis
             → Java compiler → Partial bytecode → SootUp / Jimple
 ```
 
-| Research area | Evaluation and findings |
-| --- | --- |
-| Source-level resolution | 917,584 occurrences; Spoon resolved 94.0% versus 61.4% for JavaParser under the evaluated incomplete-classpath configuration. |
-| Partial compilation | 26,775 target methods from 283 repositories; baseline JESS and JESSpro achieved comparable global compilation success (60.31% and 60.35%). |
-| Downstream analysis | 17,625 Jimple-comparable method pairs; 74.40% were identical at the evaluated Jimple level. Constant propagation revealed differences among comparable non-identical cases. |
+The research focused on three areas:
+
+- Comparing Spoon and JavaParser for symbol resolution in incomplete Java programs.
+- Evaluating Spoon-informed stub synthesis against baseline JESS.
+- Studying how partial compilation affects bytecode-level analysis using SootUp, Jimple and constant propagation.
 
 ### Selected research repositories
 
